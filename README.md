@@ -1,7 +1,8 @@
 # Project Name
+Capstone
 
 ## What this is
-One-paragraph description of the capstone project.
+AI-assisted development, core skill of this track, and it starts with a working toolchain.
 
 ## Stack
 - Frontend: ...
