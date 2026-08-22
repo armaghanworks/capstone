@@ -1,0 +1,55 @@
+.app-shell {
+  max-width: 480px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  font-family: system-ui, sans-serif;
+}
+
+.app-shell h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.field {
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.field input {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.field input[aria-invalid="true"] {
+  border-color: #d33;
+}
+
+.field .error {
+  color: #d33;
+  font-size: 0.85rem;
+  margin-top: 0.35rem;
+}
+
+button[type="submit"] {
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 6px;
+  background: #2b6cb0;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button[type="submit"]:disabled {
+  background: #9db8d6;
+  cursor: not-allowed;
+}
